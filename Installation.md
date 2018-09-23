@@ -8,7 +8,7 @@ Since this project is based on the Laravel framework, you should check the offic
 ### Optional Dependencies
 Furthermore there are some optional dependencies that will either add features, improve the applications performance or the development/production environment.
 * [Docker](https://docs.docker.com/) and [Docker Compose](https://docs.docker.com/compose/) (if you want to use the included, and easy to use, way of running the servers.)
-* Redis. (Improved caching functionality. This is included in our docker setup, but if you for some reason want to stay away from docker, you can setup your own redis server, and edit the .env file accordingly)
+* [Redis](https://redis.io). (Improved caching functionality. This is included in our docker setup, but if you for some reason want to stay away from docker, you can setup your own redis server, and edit the .env file accordingly)
 
 # Installation
 
