@@ -1,7 +1,7 @@
 These instructions will get you a copy of the project up and running on your local machine for development and testing purposes. See deployment for notes on how to deploy the project on a live system.
 
 ## Prerequisites
-Since this project is based on the Laravel framework, you should check the official laravel installation guide for server requirements before you start. [Official Documentation](https://laravel.com/docs/5.6/installation#installation)
+Since this project is based on the Laravel framework, you should check the official laravel installation guide for server requirements before you start. [Official Documentation](https://laravel.com/docs/6.x/installation#server-requirements)
 
 ### Optional Dependencies
 Furthermore there are some optional dependencies that will either add features, improve the applications performance or the development/production environment.
