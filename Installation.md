@@ -16,9 +16,9 @@ Clone the repository
 
     git clone https://github.com/jlndk/TimeEditEdit.git
 
-Switch to the backend folder
+Switch to the cloned folder
 
-    cd TimeEditEdit/backend
+    cd TimeEditEdit
 
 Install all the dependencies using composer
 
@@ -32,16 +32,15 @@ Generate a new application key
 
     php artisan key:generate
 
-Go back to the root folder and start the local development server
+Start the local development server
 
-    cd ..
     docker-compose up -d
 
 You can now access the server at http://localhost
 
 ### Without docker-compose
 If you don't want to use Docker you can start a development server this way:
-
     php artisan serve
 
-You can now access the server at http://localhost:8000
+You can now access the server at http://localhost:8000.
+Remember to edit the .env with the right address, username and password for redis.
